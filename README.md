@@ -126,6 +126,7 @@ Table of Contents
 - [Two Minute Papers](https://www.youtube.com/c/K%C3%A1rolyZsolnai/featured)
 - [bycloud](https://www.youtube.com/channel/UCgfe2ooZD3VJPB6aJAnuQng)
 - [AI Engineering](https://www.youtube.com/c/AIEngineeringLife)
+- [SpecStream Data Catalog](https://specstream.ai/data) : 25.9M+ structured CSV datasets across 182+ families and 56 native languages covering global companies, RIA wealth advisers, federal contractors, clinical trials, and FDA MedTech.
 
 ## Computer Science / Algorithms
 
